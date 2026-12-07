@@ -35,17 +35,6 @@ Cinco aplicaciones para medir, gestionar y reducir la huella de carbono: dos API
 
 Proyecto en equipo: una plataforma web y una app móvil para gestionar productos, clientes y pedidos. Hice interfaces en React con Vite, servicios REST con Node.js y Express sobre MongoDB (con Mongoose), parte de la autenticación y pantallas de la app con React Native y Expo.
 
-## Estadísticas
-
-<p>
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=EdwinAlfaro123&show_icons=true&hide_border=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=EdwinAlfaro123&layout=compact&hide_border=true" />
-</p>
-
-<p>
-  <img src="https://streak-stats.demolab.com?user=EdwinAlfaro123&hide_border=true" />
-</p>
-
 ## Contacto
 
 edwinalfaro2007.windows@gmail.com
