@@ -16,23 +16,17 @@ Hablo español (nativo) e inglés básico.
 
 ## Lenguajes
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=java,js,html,css,cs&theme=dark" />
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=java,js,html,css,cs&theme=light" />
-  <img src="https://skillicons.dev/icons?i=java,js,html,css,cs&theme=dark" />
-</picture>
+<p>
+  <img src="https://skillicons.dev/icons?i=java,js,html,css,cs" />
+</p>
 
 Y SQL para las bases de datos.
 
-<img src="lenguajes.svg" width="100%" alt="Gráfica de pastel: HTML 49,7 %, JavaScript 38,6 %, CSS 9,0 %, Java 2,6 %, otros 0,1 %" />
-
 ## Tecnologías y herramientas
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=spring,maven,react,vite,bootstrap,nodejs,express,mongodb,git,github,vscode,figma,postman,heroku&theme=dark" />
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=spring,maven,react,vite,bootstrap,nodejs,express,mongodb,git,github,vscode,figma,postman,heroku&theme=light" />
-  <img src="https://skillicons.dev/icons?i=spring,maven,react,vite,bootstrap,nodejs,express,mongodb,git,github,vscode,figma,postman,heroku&theme=dark" />
-</picture>
+<p>
+  <img src="https://skillicons.dev/icons?i=spring,maven,react,vite,bootstrap,nodejs,express,mongodb,git,github,vscode,figma,postman,heroku" />
+</p>
 
 Uso también Spring Security, Spring Data JPA con Hibernate, Bean Validation, Oracle Database, Mongoose, JWT, Argon2id, Cloudinary, JavaMail, Axios, ApexCharts, D3.js y SweetAlert2.
 
@@ -59,6 +53,8 @@ Proyecto en equipo: una plataforma web y una app móvil para gestionar productos
 | Web | React, Vite | Interfaces para la gestión comercial: productos, clientes y pedidos. |
 | API REST | Node.js, Express, MongoDB, Mongoose | Servicios backend que consume la web y la app, con la información guardada en MongoDB. Incluye parte de la autenticación y la seguridad. |
 | App móvil | React Native, Expo | Funciones de la plataforma llevadas al móvil. |
+
+<img src="lenguajes.svg" width="100%" alt="Barra con el porcentaje de cada lenguaje en mis repositorios" />
 
 ## Contacto
 
