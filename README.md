@@ -33,8 +33,16 @@ Cinco aplicaciones para medir, gestionar y reducir la huella de carbono: dos API
 
 ### Anti-Bots
 
-Proyecto en equipo: una plataforma web y una app móvil para gestionar productos, clientes y pedidos. Hice interfaces en React con Vite, servicios REST con Node.js y Express sobre MongoDB (con Mongoose), parte de la autenticación y pantallas de la app con React Native y Expo.
+Proyecto en equipo: una plataforma web y una app móvil para gestionar productos, clientes y pedidos. Participé en las tres partes y trabajamos con Git y GitHub.
+
+| Aplicación | Tecnologías | Qué hace |
+|---|---|---|
+| Web | React, Vite | Interfaces para la gestión comercial: productos, clientes y pedidos. |
+| API REST | Node.js, Express, MongoDB, Mongoose | Servicios backend que consume la web y la app, con la información guardada en MongoDB. Incluye parte de la autenticación y la seguridad. |
+| App móvil | React Native, Expo | Funciones de la plataforma llevadas al móvil. |
 
 ## Contacto
+
+<a href="mailto:edwinalfaro2007.windows@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
 
 edwinalfaro2007.windows@gmail.com
