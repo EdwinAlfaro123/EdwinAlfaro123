@@ -4,7 +4,7 @@
 
 ## Sobre mí
 
-<img align="right" width="220" src="animalito.png" alt="Osito escribiendo en el portátil" />
+<img align="right" width="220" src="Busy Cute Sticker – Busy Cute Bear – discover and share GIFs.gif" alt="Osito escribiendo en el portátil" />
 
 Terminé el bachillerato técnico en Desarrollo de Software en el Instituto Técnico Ricaldone en 2026. En el backend trabajo sobre todo con Java y Spring Boot, y en el frontend con JavaScript y React. También he hecho apps móviles con React Native, Expo, Framework7 y Capacitor.
 
