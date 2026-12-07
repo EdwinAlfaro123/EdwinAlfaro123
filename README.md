@@ -1,16 +1,51 @@
-## Hi there 👋
+<h1 align="center">Edwin Alfaro</h1>
+<p align="center">Desarrollador full stack · San Salvador, El Salvador</p>
 
-<!--
-**EdwinAlfaro123/EdwinAlfaro123** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Sobre mí
 
-Here are some ideas to get you started:
+Terminé el bachillerato técnico en Desarrollo de Software en el Instituto Técnico Ricaldone en 2026. En el backend trabajo sobre todo con Java y Spring Boot, y en el frontend con JavaScript y React. También he hecho apps móviles con React Native, Expo, Framework7 y Capacitor.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Lo que más me gusta es la parte de las API REST: diseñar los endpoints, la persistencia de datos, la autenticación y el control de acceso por roles. Busco entrar en un equipo de desarrollo donde pueda seguir aprendiendo.
+
+Hablo español (nativo) e inglés básico.
+
+## Tecnologías
+
+<p>
+  <img src="https://skillicons.dev/icons?i=java,spring,maven,js,html,css,react,vite,bootstrap,nodejs,express,mongodb,git,github,vscode,postman,heroku,cs" />
+</p>
+
+Uso también Spring Security, Spring Data JPA con Hibernate, Bean Validation, Oracle Database, Mongoose, JWT, Argon2id, Cloudinary, JavaMail, Axios, ApexCharts, D3.js y SweetAlert2.
+
+## Proyectos
+
+### KarbonZero
+
+Cinco aplicaciones para medir, gestionar y reducir la huella de carbono: dos API REST, dos paneles web y una app móvil híbrida.
+
+| Aplicación | Tecnologías | Qué hace |
+|---|---|---|
+| API móvil | Java 17, Spring Boot, Spring Security, JPA, Oracle | Más de 200 endpoints y 28 entidades (usuarios, amigos, logros, vehículos, vivienda, alimentación, transporte...). Calcula las emisiones de CO₂ por categoría y pinta mapas por país con GeoJSON de Centroamérica. Sesión con JWT en cookies, contraseñas con Argon2id, recuperación por correo e imágenes en Cloudinary. |
+| App móvil | Framework7, Capacitor, Vite, ApexCharts | App Android para registrar consumos con gráficas y geolocalización nativa. Tiene perfiles, amigos, logros y canales de comunidad. |
+| API web | Java 17, Spring Boot 3.4, Spring Security, JPA, Oracle | 84 endpoints y 8 entidades. Roles, filtro JWT propio, excepciones personalizadas y correos por SMTP. Desplegada como WAR en Heroku. |
+| Panel institucional | JavaScript, Bootstrap 5, Vite, D3.js, ApexCharts | SPA con enrutador propio: dashboard, consumos, mapa interactivo y exportación de informes a Excel (ExcelJS) y PDF (html2pdf.js). |
+| Panel de gestión | JavaScript, Bootstrap 5, Vite, SweetAlert2 | CRUD del catálogo (alimentos, vehículos, viviendas, mascotas, empresas, países...) y de los administradores. |
+
+### Anti-Bots
+
+Proyecto en equipo: una plataforma web y una app móvil para gestionar productos, clientes y pedidos. Hice interfaces en React con Vite, servicios REST con Node.js y Express sobre MongoDB (con Mongoose), parte de la autenticación y pantallas de la app con React Native y Expo.
+
+## Estadísticas
+
+<p>
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=EdwinAlfaro123&show_icons=true&hide_border=true" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=EdwinAlfaro123&layout=compact&hide_border=true" />
+</p>
+
+<p>
+  <img src="https://streak-stats.demolab.com?user=EdwinAlfaro123&hide_border=true" />
+</p>
+
+## Contacto
+
+edwinalfaro2007.windows@gmail.com
