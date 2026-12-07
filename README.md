@@ -4,7 +4,7 @@
 
 ## Sobre mí
 
-<img align="left" width="200" src="animalito.gif" alt="Osito con gafas de sol escribiendo en el portátil" />
+<img align="right" width="200" src="animalito.gif" alt="Osito con gafas de sol escribiendo en el portátil" />
 
 Terminé el bachillerato técnico en Desarrollo de Software en el Instituto Técnico Ricaldone en 2026. En el backend trabajo sobre todo con Java y Spring Boot, y en el frontend con JavaScript y React. También he hecho apps móviles con React Native, Expo, Framework7 y Capacitor.
 
@@ -12,7 +12,7 @@ Lo que más me gusta es la parte de las API REST: diseñar los endpoints, la per
 
 Hablo español (nativo) e inglés básico.
 
-<br clear="left" />
+<br clear="right" />
 
 ## Lenguajes
 
