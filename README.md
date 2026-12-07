@@ -4,7 +4,7 @@
 
 ## Sobre mí
 
-<img align="right" width="200" src="animalito.gif" alt="Osito con gafas de sol escribiendo en el portátil" />
+<img align="right" width="220" src="animalito.png" alt="Osito escribiendo en el portátil" />
 
 Terminé el bachillerato técnico en Desarrollo de Software en el Instituto Técnico Ricaldone en 2026. En el backend trabajo sobre todo con Java y Spring Boot, y en el frontend con JavaScript y React. También he hecho apps móviles con React Native, Expo, Framework7 y Capacitor.
 
@@ -16,17 +16,23 @@ Hablo español (nativo) e inglés básico.
 
 ## Lenguajes
 
-<p>
-  <img src="https://skillicons.dev/icons?i=java,js,html,css,cs" />
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=java,js,html,css,cs&theme=dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=java,js,html,css,cs&theme=light" />
+  <img src="https://skillicons.dev/icons?i=java,js,html,css,cs&theme=dark" />
+</picture>
 
 Y SQL para las bases de datos.
 
+<img src="lenguajes.svg" width="100%" alt="Gráfica de pastel: HTML 49,7 %, JavaScript 38,6 %, CSS 9,0 %, Java 2,6 %, otros 0,1 %" />
+
 ## Tecnologías y herramientas
 
-<p>
-  <img src="https://skillicons.dev/icons?i=spring,maven,react,vite,bootstrap,nodejs,express,mongodb,git,github,vscode,figma,postman,heroku" />
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=spring,maven,react,vite,bootstrap,nodejs,express,mongodb,git,github,vscode,figma,postman,heroku&theme=dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=spring,maven,react,vite,bootstrap,nodejs,express,mongodb,git,github,vscode,figma,postman,heroku&theme=light" />
+  <img src="https://skillicons.dev/icons?i=spring,maven,react,vite,bootstrap,nodejs,express,mongodb,git,github,vscode,figma,postman,heroku&theme=dark" />
+</picture>
 
 Uso también Spring Security, Spring Data JPA con Hibernate, Bean Validation, Oracle Database, Mongoose, JWT, Argon2id, Cloudinary, JavaMail, Axios, ApexCharts, D3.js y SweetAlert2.
 
