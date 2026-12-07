@@ -1,7 +1,10 @@
-<h1 align="center">Edwin Alfaro</h1>
-<p align="center">Desarrollador full stack · San Salvador, El Salvador</p>
+<p align="center">
+  <img src="header.svg" width="100%" alt="Edwin Alfaro, desarrollador full stack en San Salvador, El Salvador" />
+</p>
 
 ## Sobre mí
+
+<img align="left" width="200" src="animalito.gif" alt="Osito con gafas de sol escribiendo en el portátil" />
 
 Terminé el bachillerato técnico en Desarrollo de Software en el Instituto Técnico Ricaldone en 2026. En el backend trabajo sobre todo con Java y Spring Boot, y en el frontend con JavaScript y React. También he hecho apps móviles con React Native, Expo, Framework7 y Capacitor.
 
@@ -9,10 +12,20 @@ Lo que más me gusta es la parte de las API REST: diseñar los endpoints, la per
 
 Hablo español (nativo) e inglés básico.
 
-## Tecnologías
+<br clear="left" />
+
+## Lenguajes
 
 <p>
-  <img src="https://skillicons.dev/icons?i=java,spring,maven,js,html,css,react,vite,bootstrap,nodejs,express,mongodb,git,github,vscode,figma,postman,heroku,cs" />
+  <img src="https://skillicons.dev/icons?i=java,js,html,css,cs" />
+</p>
+
+Y SQL para las bases de datos.
+
+## Tecnologías y herramientas
+
+<p>
+  <img src="https://skillicons.dev/icons?i=spring,maven,react,vite,bootstrap,nodejs,express,mongodb,git,github,vscode,figma,postman,heroku" />
 </p>
 
 Uso también Spring Security, Spring Data JPA con Hibernate, Bean Validation, Oracle Database, Mongoose, JWT, Argon2id, Cloudinary, JavaMail, Axios, ApexCharts, D3.js y SweetAlert2.
@@ -45,3 +58,5 @@ Proyecto en equipo: una plataforma web y una app móvil para gestionar productos
 
 <a href="mailto:edwinalfaro2007.windows@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" alt="Gmail" /></a>
 <a href="https://www.instagram.com/edwinalfaro_18_02/"><img src="https://skillicons.dev/icons?i=instagram" alt="Instagram" /></a>
+
+edwinalfaro2007.windows@gmail.com · [@edwinalfaro_18_02](https://www.instagram.com/edwinalfaro_18_02/)
