@@ -12,7 +12,7 @@ Hablo español (nativo) e inglés básico.
 ## Tecnologías
 
 <p>
-  <img src="https://skillicons.dev/icons?i=java,spring,maven,js,html,css,react,vite,bootstrap,nodejs,express,mongodb,git,github,vscode,postman,heroku,cs" />
+  <img src="https://skillicons.dev/icons?i=java,spring,maven,js,html,css,react,vite,bootstrap,nodejs,express,mongodb,git,github,vscode,figma,postman,heroku,cs" />
 </p>
 
 Uso también Spring Security, Spring Data JPA con Hibernate, Bean Validation, Oracle Database, Mongoose, JWT, Argon2id, Cloudinary, JavaMail, Axios, ApexCharts, D3.js y SweetAlert2.
@@ -45,3 +45,5 @@ Proyecto en equipo: una plataforma web y una app móvil para gestionar productos
 
 <a href="mailto:edwinalfaro2007.windows@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" alt="Gmail" /></a>
 <a href="https://www.instagram.com/edwinalfaro_18_02/"><img src="https://skillicons.dev/icons?i=instagram" alt="Instagram" /></a>
+
+edwinalfaro2007.windows@gmail.com · [@edwinalfaro_18_02](https://www.instagram.com/edwinalfaro_18_02/)
