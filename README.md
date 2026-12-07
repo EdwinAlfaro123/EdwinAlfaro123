@@ -4,13 +4,23 @@
 
 ## Sobre mí
 
-<img align="right" width="220" src="Busy Cute Sticker – Busy Cute Bear – discover and share GIFs.gif" alt="Osito escribiendo en el portátil" />
+<picture>
+  <source media="(max-width: 767px)" srcset="vacio.png" />
+  <img align="right" src="osito.gif" alt="Osito escribiendo en el portátil" />
+</picture>
 
 Terminé el bachillerato técnico en Desarrollo de Software en el Instituto Técnico Ricaldone en 2026. En el backend trabajo sobre todo con Java y Spring Boot, y en el frontend con JavaScript y React. También he hecho apps móviles con React Native, Expo, Framework7 y Capacitor.
 
 Lo que más me gusta es la parte de las API REST: diseñar los endpoints, la persistencia de datos, la autenticación y el control de acceso por roles. Busco entrar en un equipo de desarrollo donde pueda seguir aprendiendo.
 
 Hablo español (nativo) e inglés básico.
+
+<p align="center">
+  <picture>
+    <source media="(max-width: 767px)" srcset="osito.gif" />
+    <img src="vacio.png" alt="" />
+  </picture>
+</p>
 
 <br clear="right" />
 
