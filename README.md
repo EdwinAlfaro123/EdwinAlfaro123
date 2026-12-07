@@ -43,6 +43,6 @@ Proyecto en equipo: una plataforma web y una app móvil para gestionar productos
 
 ## Contacto
 
-<a href="mailto:edwinalfaro2007.windows@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
+<a href="mailto:edwinalfaro2007.windows@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" alt="Gmail" /></a>
 
 edwinalfaro2007.windows@gmail.com
