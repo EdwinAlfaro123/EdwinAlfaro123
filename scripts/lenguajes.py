@@ -1,5 +1,10 @@
-"""Genera lenguajes.svg con el porcentaje de cada lenguaje en los repositorios
-públicos de un usuario de GitHub. Lo ejecuta la Action .github/workflows/lenguajes.yml.
+"""Genera lenguajes.svg con el porcentaje de cada lenguaje en todos los
+repositorios en los que ha trabajado un usuario de GitHub: los suyos, los de
+equipos en los que es colaborador, los de sus organizaciones y cualquier otro
+en el que tenga commits. Lo ejecuta la Action .github/workflows/lenguajes.yml.
+
+Con el secreto PERFIL_TOKEN (token personal) cuenta también los repos privados
+y los de organizaciones. Sin él, solo puede contar los repos públicos propios.
 
 Solo usa la librería estándar de Python.
 """
@@ -11,13 +16,12 @@ from datetime import date
 
 # ---- Ajustes ---------------------------------------------------------------
 USUARIO = "EdwinAlfaro123"
-# Repositorios que no quieres contar (por nombre exacto).
+# Repos que no quieres contar: el nombre ("14-02") o dueño/nombre ("org/repo").
 EXCLUIR = {"EdwinAlfaro123"}
-# Cuántos lenguajes salen con su propio trozo; el resto va a "Otros".
 SALIDA = "lenguajes.svg"
 # ---------------------------------------------------------------------------
 
-# Colores oficiales de GitHub (Linguist) para cada lenguaje.
+# Colores de GitHub (Linguist). Con token se usan los que da la API.
 COLORES = {
     "HTML": "#e34c26", "JavaScript": "#f1e05a", "CSS": "#663399", "Java": "#b07219",
     "TypeScript": "#3178c6", "Python": "#3572A5", "C#": "#178600", "PLSQL": "#dad8d8",
@@ -31,29 +35,96 @@ MAX_LENGUAJES = 6
 MESES = ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio",
          "agosto", "septiembre", "octubre", "noviembre", "diciembre"]
 
+LANGS = "languages(first: 30) { edges { size node { name color } } }"
+CAMPOS = f"nameWithOwner name isFork {LANGS}"
 
-def api(url):
-    req = urllib.request.Request(url, headers={"Accept": "application/vnd.github+json"})
-    token = os.environ.get("GITHUB_TOKEN")
+
+def peticion(url, token, datos=None):
+    req = urllib.request.Request(url, data=datos, headers={"Accept": "application/vnd.github+json"})
     if token:
         req.add_header("Authorization", f"Bearer {token}")
     with urllib.request.urlopen(req) as r:
         return json.load(r)
 
 
-def recoger():
+def graphql(token, consulta, variables=None):
+    cuerpo = json.dumps({"query": consulta, "variables": variables or {}}).encode()
+    res = peticion("https://api.github.com/graphql", token, cuerpo)
+    if res.get("errors"):
+        raise RuntimeError(res["errors"])
+    return res["data"]
+
+
+def excluido(repo):
+    return repo["isFork"] or repo["name"] in EXCLUIR or repo["nameWithOwner"] in EXCLUIR
+
+
+def recoger_con_token(token):
+    repos = {}
+
+    def guardar(r):
+        if r and not excluido(r):
+            repos[r["nameWithOwner"]] = r
+
+    # 1. Repos propios, de equipo (colaborador) y de organizaciones.
+    cursor = None
+    while True:
+        d = graphql(token, f"""query($c: String) {{ viewer {{
+            repositories(first: 100, after: $c,
+              ownerAffiliations: [OWNER, COLLABORATOR, ORGANIZATION_MEMBER]) {{
+              pageInfo {{ hasNextPage endCursor }} nodes {{ {CAMPOS} }} }} }} }}""", {"c": cursor})
+        bloque = d["viewer"]["repositories"]
+        for r in bloque["nodes"]:
+            guardar(r)
+        if not bloque["pageInfo"]["hasNextPage"]:
+            break
+        cursor = bloque["pageInfo"]["endCursor"]
+
+    # 2. Cualquier otro repo con commits suyos, año por año.
+    anios = graphql(token, "query { viewer { contributionsCollection { contributionYears } } }")
+    for anio in anios["viewer"]["contributionsCollection"]["contributionYears"]:
+        d = graphql(token, f"""query($desde: DateTime, $hasta: DateTime) {{ viewer {{
+            contributionsCollection(from: $desde, to: $hasta) {{
+              commitContributionsByRepository(maxRepositories: 100) {{
+                repository {{ {CAMPOS} }} }} }} }} }}""",
+                    {"desde": f"{anio}-01-01T00:00:00Z", "hasta": f"{anio}-12-31T23:59:59Z"})
+        for c in d["viewer"]["contributionsCollection"]["commitContributionsByRepository"]:
+            guardar(c["repository"])
+
+    # 3. Repos a los que ha contribuido con pull requests.
+    d = graphql(token, f"""query {{ viewer {{
+        repositoriesContributedTo(first: 100, includeUserRepositories: true,
+          contributionTypes: [COMMIT, PULL_REQUEST, REPOSITORY]) {{ nodes {{ {CAMPOS} }} }} }} }}""")
+    for r in d["viewer"]["repositoriesContributedTo"]["nodes"]:
+        guardar(r)
+
+    totales, contados = {}, 0
+    for r in repos.values():
+        aristas = r["languages"]["edges"]
+        if not aristas:
+            continue
+        contados += 1
+        for e in aristas:
+            nombre = e["node"]["name"]
+            totales[nombre] = totales.get(nombre, 0) + e["size"]
+            if e["node"]["color"]:
+                COLORES[nombre] = e["node"]["color"]
+    return totales, contados
+
+
+def recoger_sin_token(token):
     repos, pagina = [], 1
     while True:
-        lote = api(f"https://api.github.com/users/{USUARIO}/repos?per_page=100&page={pagina}")
+        lote = peticion(f"https://api.github.com/users/{USUARIO}/repos?per_page=100&page={pagina}", token)
         repos += lote
         if len(lote) < 100:
             break
         pagina += 1
     totales, contados = {}, 0
     for r in repos:
-        if r["fork"] or r["name"] in EXCLUIR or r["size"] == 0:
+        if r["fork"] or r["name"] in EXCLUIR or r["full_name"] in EXCLUIR or r["size"] == 0:
             continue
-        langs = api(r["languages_url"])
+        langs = peticion(r["languages_url"], token)
         if not langs:
             continue
         contados += 1
@@ -107,14 +178,19 @@ def dibujar(totales, contados, hoy):
 <text x="0" y="22" font-size="18" font-weight="600" class="t1">Lenguajes en mis repositorios</text>
 <g clip-path="url(#redondo)">{''.join(segmentos)}</g>
 {''.join(leyenda)}
-<text x="0" y="{ypie}" font-size="12" class="t2">Bytes de código por lenguaje, como los cuenta GitHub. {contados} repositorios propios, sin forks ni repos vacíos.</text>
+<text x="0" y="{ypie}" font-size="12" class="t2">Bytes de código por lenguaje, como los cuenta GitHub. {contados} repositorios en los que he trabajado, sin contar forks.</text>
 <text x="0" y="{ypie + 18}" font-size="12" class="t2">Actualizado el {fecha}.</text>
 </svg>
 '''
 
 
 if __name__ == "__main__":
-    totales, contados = recoger()
+    token_perfil = os.environ.get("PERFIL_TOKEN")
+    if token_perfil:
+        totales, contados = recoger_con_token(token_perfil)
+    else:
+        print("Sin PERFIL_TOKEN: solo se cuentan los repos públicos propios.")
+        totales, contados = recoger_sin_token(os.environ.get("GITHUB_TOKEN"))
     with open(SALIDA, "w", encoding="utf-8") as f:
         f.write(dibujar(totales, contados, date.today()))
     print(f"{SALIDA} generado con {contados} repositorios")
