@@ -44,5 +44,4 @@ Proyecto en equipo: una plataforma web y una app móvil para gestionar productos
 ## Contacto
 
 <a href="mailto:edwinalfaro2007.windows@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" alt="Gmail" /></a>
-
-edwinalfaro2007.windows@gmail.com
+<a href="https://www.instagram.com/edwinalfaro_18_02/"><img src="https://skillicons.dev/icons?i=instagram" alt="Instagram" /></a>
